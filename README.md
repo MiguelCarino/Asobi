@@ -35,6 +35,12 @@ The classic flower-card game against the computer.
 - Multi-round matches (3 / 6 / 12) with running score and alternating dealer, live yaku
   panels, and an AI that plays toward achievable yaku.
 
+## Dependencies per platform
+
+Use: any current browser on Linux, macOS or Windows, nothing to install.
+
+Serving a copy locally needs Python 3: Fedora and Debian/Ubuntu have it, `brew install python` on a Mac, `winget install --id Python.Python.3.13` on Windows (where the command is `py -m http.server 8000`).
+
 ## Run it
 
 Static site:
