@@ -8,6 +8,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Selector de juegos',
         '⚠ STAMPEDE INCOMING': '⚠ ¡ESTAMPIDA EN CAMINO!',
@@ -220,6 +221,7 @@ const I18N = {
         'spectate': 'observar',
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Seletor de jogos',
         '⚠ STAMPEDE INCOMING': '⚠ ESTOURO DE MANADA A CAMINHO',
@@ -432,6 +434,7 @@ const I18N = {
         'spectate': 'assistir',
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Выбор игры',
         '⚠ STAMPEDE INCOMING': '⚠ НАДВИГАЕТСЯ СТАДО',
@@ -644,6 +647,7 @@ const I18N = {
         'spectate': 'наблюдать',
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'ゲームの選択',
         '⚠ STAMPEDE INCOMING': '⚠ 暴走する群れが接近中',
