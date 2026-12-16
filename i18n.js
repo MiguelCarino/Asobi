@@ -8,6 +8,7 @@
 
 const I18N = {
     es: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Selector de juegos',
         '⚠ STAMPEDE INCOMING': '⚠ ¡ESTAMPIDA EN CAMINO!',
@@ -220,6 +221,7 @@ const I18N = {
         'spectate': 'observar',
     },
     'pt-BR': {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Seletor de jogos',
         '⚠ STAMPEDE INCOMING': '⚠ ESTOURO DE MANADA A CAMINHO',
@@ -432,6 +434,7 @@ const I18N = {
         'spectate': 'assistir',
     },
     ru: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'Выбор игры',
         '⚠ STAMPEDE INCOMING': '⚠ НАДВИГАЕТСЯ СТАДО',
@@ -644,6 +647,7 @@ const I18N = {
         'spectate': 'наблюдать',
     },
     ja: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // aria label, map-event banners, Koi-Koi yaku glosses
         'Game chooser': 'ゲームの選択',
         '⚠ STAMPEDE INCOMING': '⚠ 暴走する群れが接近中',
